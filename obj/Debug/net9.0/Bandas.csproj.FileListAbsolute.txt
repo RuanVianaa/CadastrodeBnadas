@@ -1,0 +1,14 @@
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.AssemblyInfoInputs.cache
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.AssemblyInfo.cs
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.csproj.CoreCompileInputs.cache
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\bin\Debug\net9.0\Bandas.exe
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\bin\Debug\net9.0\Bandas.deps.json
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\bin\Debug\net9.0\Bandas.runtimeconfig.json
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\bin\Debug\net9.0\Bandas.dll
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\bin\Debug\net9.0\Bandas.pdb
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.dll
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\refint\Bandas.dll
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.pdb
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.genruntimeconfig.cache
+C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\ref\Bandas.dll
