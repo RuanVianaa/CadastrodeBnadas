@@ -12,3 +12,18 @@ C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\refint\Banda
 C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.pdb
 C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\Bandas.genruntimeconfig.cache
 C:\Users\ruanp\OneDrive\Desktop\Projects C#\Bandas\obj\Debug\net9.0\ref\Bandas.dll
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\bin\Debug\net9.0\Bandas.exe
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\bin\Debug\net9.0\Bandas.deps.json
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\bin\Debug\net9.0\Bandas.runtimeconfig.json
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\bin\Debug\net9.0\Bandas.dll
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\bin\Debug\net9.0\Bandas.pdb
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.AssemblyInfoInputs.cache
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.AssemblyInfo.cs
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.csproj.CoreCompileInputs.cache
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.sourcelink.json
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.dll
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\refint\Bandas.dll
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.pdb
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\Bandas.genruntimeconfig.cache
+C:\Users\16529736646\Projeto_Bandas\CadastrodeBnadas\obj\Debug\net9.0\ref\Bandas.dll
